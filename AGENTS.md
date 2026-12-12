@@ -111,3 +111,9 @@ python3 scripts/test_installation.py
 Individual CLIs support `--json` and return `0` on pass, `2` on validation failure, and argparse's non-zero usage code for invalid invocation.
 
 Static validation does not claim visual quality. Perceptual material allocation, identity, construction, composition, full-size quality, and target-size readability require manual visual QA.
+
+## Архитектурный принцип вызова навыков
+
+**Архитектурный принцип на будущее: короткий промпт, самодостаточный навык, никаких дублирующих инструкций.**
+
+Промпт передаёт задачу, вход, необходимые переменные и вызов навыка. Постоянные алгоритм, стиль, формат, ограничения и проверка результата остаются у канонического навыка и его явно включённых компонентов. Не дублировать постоянные инструкции в промптах; исправлять источник, проверять минимальный вызов, выпускать изменения отдельно. Это относится к пользовательскому вызову, а не к необходимой генерации внутренних промптов или обязательным проверкам. Правило действует на будущие изменения и не требует переписывать существующие версии. [Общий принцип](https://github.com/sevranty/ai-skills#архитектурный-принцип-вызова-навыков) — ссылка для разработки, не runtime-зависимость.
