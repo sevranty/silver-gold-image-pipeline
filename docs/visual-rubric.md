@@ -95,3 +95,7 @@ known_limitations: []
 - SVG anchors demonstrate structural examples only; they do not prove generator reproducibility.
 - Metal ratio is declared and then manually judged; no pixel-perfect CV score is a source of truth in v0.1.0.
 - A generator or model upgrade invalidates prior visual evidence unless the exact asset bytes remain unchanged.
+
+## Technical validation versus visual acceptance
+
+Static validation of anchors, checksums and declared coverage remains technical evidence. Inspect actual output at each materially different intended scale, reuse the same review when asset bytes, scale and intended use are unchanged. Do not require additional aesthetic assertions or treat static PASS as visual acceptance. Existing full-size and target-size contract remains intact. A passing technical check is not a subjective visual verdict. Do not add review stages or repeat unchanged proven checks; preserve safety, required approvals and delivery checks.
